@@ -2,10 +2,11 @@
 class Genrand < Formula
   desc "Generate cryptographically random strings"
   version "0.1.0"
-  url "https://github.com/remino/remutils/releases/download/genrand@0.1.0/genrand@0.1.0.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/genrand@0.1.0/genrand@0.1.0.tar.gz"
   sha256 "9ce3eefcf8630193a8a3cb72825f5fa423dc95d1d8de725699e737ab0b47d005"
   license "ISC"
-  homepage "https://github.com/remino/remutils/tree/main/genrand"
+  homepage "https://github.com/remino/remtools/tree/main/genrand"
+  revision 1
 
   depends_on "bash"
 

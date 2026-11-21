@@ -2,10 +2,11 @@
 class Vidmod < Formula
   desc "Video modification helpers."
   version "3.2.2"
-  url "https://github.com/remino/remutils/releases/download/vidmod@3.2.2/vidmod@3.2.2.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/vidmod@3.2.2/vidmod@3.2.2.tar.gz"
   sha256 "c3bcec450b99e23da860068eedd10433e9ddf236433c04e38f7816214f321b3e"
   license "ISC"
-  homepage "https://github.com/remino/remutils"
+  homepage "https://github.com/remino/remtools"
+  revision 1
 
   depends_on "bash"
   depends_on "ffmpeg"

@@ -1,11 +1,11 @@
 # vim: set ft=ruby :
 class Maconf < Formula
   desc "Get and set common macOS preferences"
-  url "https://github.com/remino/remutils/releases/download/maconf@1.1.1/maconf@1.1.1.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/maconf@1.1.1/maconf@1.1.1.tar.gz"
   sha256 "560100a79f85fdca05f94d56f81b2288319aed6e92332c77b20247a3eda95a02"
   license "ISC"
-  homepage "https://github.com/remino/remutils/tree/main/maconf"
-  revision 1
+  homepage "https://github.com/remino/remtools/tree/main/maconf"
+  revision 2
 
   depends_on :macos
 

@@ -2,10 +2,11 @@
 class Vid2gif < Formula
   desc "Convert video files into animated GIFs."
   version "2.0.0"
-  url "https://github.com/remino/remutils/releases/download/vid2gif@2.0.0/vid2gif@2.0.0.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/vid2gif@2.0.0/vid2gif@2.0.0.tar.gz"
   sha256 "488e30ad4c5fcdf4efaa5aa3afb687cc875f82c691e8058d48e19ad13a91a125"
   license "ISC"
-  homepage "https://github.com/remino/remutils"
+  homepage "https://github.com/remino/remtools"
+  revision 1
 
   depends_on "bash"
   depends_on "ffmpeg"

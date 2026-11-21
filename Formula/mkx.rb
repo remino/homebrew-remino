@@ -2,10 +2,11 @@
 class Mkx < Formula
   desc "Make new executable shell script file from template."
   version "3.3.0"
-  url "https://github.com/remino/remutils/releases/download/mkx@3.3.0/mkx@3.3.0.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/mkx@3.3.0/mkx@3.3.0.tar.gz"
   sha256 "bc6f259fa0afcbc8768305b1790c0fb95aa6e93027b78c19d8a9785ffb165e63"
   license "ISC"
-  homepage "https://github.com/remino/remutils"
+  homepage "https://github.com/remino/remtools"
+  revision 1
 
   depends_on "bash"
 

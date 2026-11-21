@@ -2,10 +2,11 @@
 class Imgmod < Formula
   desc "Image modification helpers."
   version "2.2.0"
-  url "https://github.com/remino/remutils/releases/download/imgmod@2.2.0/imgmod@2.2.0.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/imgmod@2.2.0/imgmod@2.2.0.tar.gz"
   sha256 "0d8a42e0eb908fca1b21d2b73fb14995679f606d655e413c9f9fae72950cbbf6"
   license "ISC"
-  homepage "https://github.com/remino/remutils"
+  homepage "https://github.com/remino/remtools"
+  revision 1
 
   depends_on "bash"
   depends_on "imagemagick"

@@ -1,11 +1,11 @@
 # vim: set ft=ruby :
 class Prj < Formula
   desc "Create and manage dated project directories from optional templates."
-  url "https://github.com/remino/remutils/releases/download/prj@4.0.2/prj@4.0.2.tar.gz"
+  url "https://github.com/remino/remtools/releases/download/prj@4.0.2/prj@4.0.2.tar.gz"
   sha256 "10f431e49bf568002fa779a30c1a830920421774dd611029fd10aaa1336a2b64"
   license "ISC"
-  homepage "https://github.com/remino/remutils"
-  revision 1
+  homepage "https://github.com/remino/remtools"
+  revision 2
 
   depends_on "bash"
 
