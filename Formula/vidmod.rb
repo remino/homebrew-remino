@@ -1,12 +1,10 @@
 # vim: set ft=ruby :
 class Vidmod < Formula
   desc "Video modification helpers."
-  version "3.2.2"
-  url "https://github.com/remino/remtools/releases/download/vidmod@3.2.2/vidmod@3.2.2.tar.gz"
-  sha256 "c3bcec450b99e23da860068eedd10433e9ddf236433c04e38f7816214f321b3e"
+  url "https://github.com/remino/remtools/releases/download/vidmod@3.3.0/vidmod@3.3.0.tar.gz"
+  sha256 "ec6e764abd1930c166291179dc3303350f59dba9135ed9939831da77a1be7a1a"
   license "ISC"
   homepage "https://github.com/remino/remtools"
-  revision 1
 
   depends_on "bash"
   depends_on "ffmpeg"
