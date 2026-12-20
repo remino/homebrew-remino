@@ -1,11 +1,10 @@
 # vim: set ft=ruby :
 class Iftttnotify < Formula
-  desc "Send IFTTT Webhooks notifications from the command-line"
-  homepage "https://github.com/remino/remtools/tree/main/iftttnotify"
-  url "https://github.com/remino/remtools/releases/download/iftttnotify@1.0.1/iftttnotify@1.0.1.tar.gz"
-  sha256 "ff29a845a820e9fd518942c2cd13d034825b59bc171f180b659f9e2b52c4eee1"
+  desc "Send IFTTT Webhooks notifications from the command line"
+  url "https://github.com/remino/remtools/releases/download/iftttnotify@2.0.0/iftttnotify@2.0.0.tar.gz"
+  sha256 "3456858ac2fd42a736c885e9e6d3c4b7b0bf83ed29c72214d439545da0df616b"
   license "ISC"
-  revision 3
+  homepage "https://github.com/remino/remtools/tree/main/iftttnotify"
 
   livecheck do
     url :stable
